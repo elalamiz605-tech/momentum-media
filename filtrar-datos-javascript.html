@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo filtrar datos en JavaScript sin perder el original | Momentum Media</title>
+<meta name="description" content="Con cinco importes ficticios y una línea de código puedes comprobar tres errores frecuentes al seleccionar gastos de una lista.">
+<link rel="canonical" href="https://media.momentum-habits.com/filtrar-datos-javascript.html">
+<meta property="og:title" content="Cómo filtrar datos en JavaScript sin perder el original">
+<meta property="og:description" content="Con cinco importes ficticios y una línea de código puedes comprobar tres errores frecuentes al seleccionar gastos de una lista.">
+<meta property="og:url" content="https://media.momentum-habits.com/filtrar-datos-javascript.html">
+<meta property="og:type" content="article">
+
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cómo filtrar datos en JavaScript sin perder el original", "description": "Con cinco importes ficticios y una línea de código puedes comprobar tres errores frecuentes al seleccionar gastos de una lista.", "url": "https://media.momentum-habits.com/filtrar-datos-javascript.html", "inLanguage": "es"}</script>
+</head><body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header><a class="brand" href="./"><img src="favicon.svg" width="36" height="36" alt=""><b>MOMENTUM <span>MEDIA</span></b></a>
+<nav><a href="./#historias">Explorar</a><a href="editorial.html">La revista</a><a href="contacto.html">Contacto</a></nav></header>
+<main id="contenido">
+<article class="story"><small>Educación</small>
+<h1>Cómo filtrar datos en JavaScript sin perder el original</h1><p class="lead">Con cinco importes ficticios y una línea de código puedes comprobar tres errores frecuentes al seleccionar gastos de una lista.</p>
+
+<h2>Convierte la pregunta en una condición</h2>
+<p>Quieres revisar todos los movimientos de al menos 20 euros. Trabaja en la consola de una página local de práctica con esta expresión escrita a mano: [8, 20, 32, -25, 20].filter(importe =&gt; importe &gt;= 20). El método evalúa cada elemento y crea una lista nueva con los que superan la prueba. El resultado debe ser [20, 32, 20].</p>
+<h2>Busca los casos que cambian el resultado</h2>
+<p>Si escribes solo el signo mayor, pierdes las dos operaciones de exactamente 20 euros. Si usas Math.abs(importe) antes de comparar, también entra el abono de 25 euros. Esa variante sirve para revisar movimientos por magnitud, aunque cambia la pregunta original. Las dos compras de 20 siguen apareciendo porque filtrar no elimina duplicados.</p>
+<h2>Comprueba lo que se conserva</h2>
+<p>Guarda la lista inicial en una variable llamada gastos y el resultado en otra llamada revision. Comprueba gastos.length y revision.length. Deben valer cinco y tres. Prueba después un umbral de 100 euros. Espera una lista vacía y muestra un mensaje si no hay coincidencias. Si trabajas con objetos en lugar de números, recuerda que ambas listas pueden compartir referencias a los mismos objetos y que editar uno puede afectar a ambas vistas.</p>
+
+<aside>Para ampliar · <a href="https://github.com/mdn/translated-content/blob/main/files/es/web/javascript/reference/global_objects/array/filter/index.md">MDN · Array.prototype.filter()</a></aside>
+<h2>También en Educación</h2>
+<ul><li><a href="busquedas-espana-2026.html">Cómo interpretar las búsquedas de 2026 en España con Google Trends</a></li><li><a href="condensacion-ventanas.html">¿De dónde salen las gotas de una ventana cerrada?</a></li><li><a href="evaporacion-ropa.html">Qué cambia cuando tiendes una camiseta bien extendida</a></li></ul>
+<a href="./#historias">← Ver todas las guías</a></article>
+</main>
+<footer><b>Momentum Media</b><nav aria-label="Información"><a href="editorial.html">Política editorial</a><a href="contacto.html">Contacto</a><a href="privacidad.html">Privacidad y cookies</a><a href="aviso-legal.html">Aviso legal</a></nav></footer>
+</body></html>

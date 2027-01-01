@@ -1,0 +1,18 @@
+<aside>
+<h2>Calcula el coste por kilo aprovechado</h2>
+<p>Introduce el precio del paquete entero y el peso que acabas consumiendo. Prueba después con otro formato.</p>
+<label>Precio (€) <input id="price" type="number" min="0" step="0.01" value="3" required></label>
+<label>Gramos consumidos <input id="weight" type="number" min="1" value="600" required></label>
+<output for="price weight"></output>
+<script>
+const price = document.querySelector('#price');
+const weight = document.querySelector('#weight');
+function calculate() {
+  document.querySelector('output').textContent = price.validity.valid && weight.validity.valid
+    ? (1000 * price.valueAsNumber / weight.valueAsNumber).toLocaleString('es-ES',{style:'currency',currency:'EUR'}) + ' por kg consumido'
+    : 'Indica un precio válido y al menos un gramo.';
+}
+price.oninput = weight.oninput = calculate;
+calculate();
+</script>
+</aside>
