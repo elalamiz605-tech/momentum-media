@@ -1,0 +1,13 @@
+<aside>
+<h2>Prueba en pantalla</h2>
+<p>Tapa el ojo izquierdo y mira la cruz con el derecho. Acércate lentamente sin forzar la vista. Cuando desaparezca el punto, pulsa el botón sin apartar la mirada.</p>
+<div class="test" aria-hidden="true">+<span id="target">●</span></div>
+<button id="toggle" aria-pressed="false">Alternar punto y línea</button>
+<script>
+const toggle = document.querySelector('#toggle');
+toggle.onclick = () => {
+  const line = document.querySelector('#target').classList.toggle('line');
+  toggle.setAttribute('aria-pressed',String(line));
+};
+</script>
+</aside>

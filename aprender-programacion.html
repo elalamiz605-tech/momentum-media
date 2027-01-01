@@ -1,3 +1,37 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,follow"><meta name="description" content="Empieza con un proyecto web pequeño y práctico."><title>Cómo aprender programación desde cero | Momentum Media</title><link rel="stylesheet" href="style.css"><link rel="icon" href="favicon.svg"></head><body><header><a class="brand" href="./">MOMENTUM<span class="accent">MEDIA</span></a><a href="./#historias">Todos los artículos</a></header><main class="prose"><p class="eyebrow">Educación · GUÍA</p><h1>Cómo aprender programación desde cero</h1><p>Empieza con un proyecto web pequeño y práctico.</p><h2>Tu primer proyecto: una página que calcula un presupuesto</h2><p>Aprender programación resulta más concreto cuando tienes un resultado que puedes comprobar. Crea una carpeta con tres archivos: index.html, style.css y app.js. No necesitas contratar alojamiento para probarlos en tu ordenador.</p><h2>Semana 1: estructura</h2><p>En HTML crea un encabezado, dos campos numéricos para ingresos y gastos y un botón. Asocia cada campo con una etiqueta. Abre el archivo en el navegador y comprueba que puedes utilizarlo con el teclado.</p><h2>Semana 2: presentación</h2><p>Usa CSS para limitar la anchura del contenido, separar los campos y mantener el texto legible en pantallas pequeñas. Prueba la página reduciendo la ventana del navegador. Evita depender de tamaños fijos que obliguen a desplazarse horizontalmente.</p><h2>Semana 3: comportamiento</h2><p>En JavaScript lee los valores de ambos campos, conviértelos a números y muestra la diferencia. Comprueba que los campos vacíos no producen resultados engañosos. Puedes empezar con esta función independiente:</p><pre><code>function saldo(ingresos, gastos) {
-  return ingresos - gastos;
-}</code></pre><h2>Pruebas que debes realizar</h2><table><thead><tr><th>Ingresos</th><th>Gastos</th><th>Resultado esperado</th></tr></thead><tbody><tr><td>1000</td><td>700</td><td>300</td></tr><tr><td>500</td><td>500</td><td>0</td></tr><tr><td>400</td><td>550</td><td>-150</td></tr></tbody></table><p>Prueba también entradas vacías y valores no válidos. Una aplicación útil debe explicar el error en lugar de mostrar un resultado incomprensible.</p><h2>Semana 4: revisión y publicación</h2><p>Guarda el proyecto con Git, redacta un README que explique cómo abrirlo y pide a otra persona que lo pruebe. Si lo publicas, no introduzcas datos personales ni claves privadas en el repositorio. Revisa las licencias de cualquier código o imagen de terceros.</p><h2>Cómo usar la IA sin dejar de aprender</h2><p>Pide explicaciones de funciones pequeñas y casos de prueba. Antes de aceptar una solución, intenta explicar qué datos entran, qué resultado sale y qué ocurre si la entrada es incorrecta. Si no puedes hacerlo, reduce el problema a un ejemplo más sencillo.</p><p>Recursos gratuitos: <a href="https://developer.mozilla.org/es/">MDN Web Docs</a> y <a href="https://www.freecodecamp.org/espanol/">freeCodeCamp en español</a>. Consulta también nuestras <a href="habilidades-digitales.html">habilidades digitales</a>.</p><p>Edición asistida por IA, pendiente de revisión editorial.</p><p><a href="./#historias">Explorar más guías →</a></p></main><footer><a href="editorial.html">Política editorial</a><a href="privacidad.html">Privacidad</a></footer></body></html>
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tu primer programa web, una calculadora de presupuesto | Momentum Media</title>
+<meta name="description" content="Construye una página que reste gastos a ingresos y aprende a detectar un error que puede pasar inadvertido cuando pruebas con números redondos.">
+<link rel="canonical" href="https://media.momentum-habits.com/aprender-programacion.html">
+<meta property="og:title" content="Tu primer programa web, una calculadora de presupuesto">
+<meta property="og:description" content="Construye una página que reste gastos a ingresos y aprende a detectar un error que puede pasar inadvertido cuando pruebas con números redondos.">
+<meta property="og:url" content="https://media.momentum-habits.com/aprender-programacion.html">
+<meta property="og:type" content="article">
+
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Tu primer programa web, una calculadora de presupuesto", "description": "Construye una página que reste gastos a ingresos y aprende a detectar un error que puede pasar inadvertido cuando pruebas con números redondos.", "url": "https://media.momentum-habits.com/aprender-programacion.html", "inLanguage": "es"}</script>
+</head><body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header><a class="brand" href="./"><img src="favicon.svg" width="36" height="36" alt=""><b>MOMENTUM <span>MEDIA</span></b></a>
+<nav><a href="./#historias">Explorar</a><a href="editorial.html">La revista</a><a href="contacto.html">Contacto</a></nav></header>
+<main id="contenido">
+<article class="story"><small>Educación</small>
+<h1>Tu primer programa web, una calculadora de presupuesto</h1><p class="lead">Construye una página que reste gastos a ingresos y aprende a detectar un error que puede pasar inadvertido cuando pruebas con números redondos.</p>
+
+<h2>Define el resultado antes de programar</h2>
+<p>Crea una carpeta con index.html, style.css y app.js. En la página enlaza la hoja de estilos y carga el script con defer. Añade un formulario con dos campos de tipo number, identificados como ingresos y gastos, y una etiqueta visible para cada uno. Usa required, min=&quot;0&quot; y step=&quot;0.01&quot; para aceptar importes positivos o cero con céntimos. Añade un botón de envío y un elemento output para el saldo.</p>
+<h2>Haz que los números signifiquen dinero</h2>
+<p>Escucha el evento submit del formulario. Usa event.preventDefault() para evitar la recarga y lee cada campo con valueAsNumber. Para este ejercicio con importes sencillos, convierte cada cantidad en céntimos mediante Math.round(valor * 100). Resta los enteros, divide entre cien y presenta la cifra con Intl.NumberFormat(&#x27;es-ES&#x27;, {style:&#x27;currency&#x27;, currency:&#x27;EUR&#x27;}). Escribe el resultado en el output mediante textContent.</p>
+<h2>Prueba los casos incómodos</h2>
+<p>Con 50 de ingreso y 50,25 de gasto debe aparecer un déficit de 25 céntimos. Con ambos a cero, el saldo es cero. En cambio, al borrar los ingresos y enviar, el formulario debe pedir el dato. Si sigue visible el saldo anterior, vacía el resultado al recibir el evento input. Por último, recorre la página con el tabulador y confirma que se distingue qué campo tiene el foco.</p>
+
+<aside>Para ampliar · <a href="https://github.com/mdn/translated-content/blob/main/files/es/web/html/reference/elements/input/number/index.md">MDN · Controles numéricos en HTML</a></aside>
+<h2>También en Educación</h2>
+<ul><li><a href="busquedas-espana-2026.html">Cómo interpretar las búsquedas de 2026 en España con Google Trends</a></li><li><a href="condensacion-ventanas.html">¿De dónde salen las gotas de una ventana cerrada?</a></li><li><a href="evaporacion-ropa.html">Qué cambia cuando tiendes una camiseta bien extendida</a></li></ul>
+<a href="./#historias">← Ver todas las guías</a></article>
+</main>
+<footer><b>Momentum Media</b><nav aria-label="Información"><a href="editorial.html">Política editorial</a><a href="contacto.html">Contacto</a><a href="privacidad.html">Privacidad y cookies</a><a href="aviso-legal.html">Aviso legal</a></nav></footer>
+</body></html>
