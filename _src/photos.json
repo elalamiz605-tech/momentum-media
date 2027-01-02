@@ -1,0 +1,386 @@
+{
+  "recordar-suenos": {
+    "source": "https://www.pexels.com/photo/man-bed-bedroom-morning-9615241/",
+    "author": "Ron Lach",
+    "alt": "Persona durmiendo en una cama con luz natural",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/9615241/pexels-photo-9615241.jpeg"
+  },
+  "memoria-humana": {
+    "source": "https://www.pexels.com/photo/a-person-writing-on-a-notebook-8091212/",
+    "author": "PNW Production",
+    "alt": "Manos escribiendo en un cuaderno al lado de un portátil",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/8091212/pexels-photo-8091212.jpeg"
+  },
+  "arcoiris": {
+    "source": "https://www.pexels.com/photo/scenic-landscape-with-a-rainbow-15465810/",
+    "author": "Diego F. Parra",
+    "alt": "Arcoíris sobre un paisaje verde y cielo nuboso",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/15465810/pexels-photo-15465810.jpeg"
+  },
+  "metodo-135": {
+    "source": "https://www.pexels.com/photo/white-notebook-on-the-table-5717416/",
+    "author": "Polina",
+    "alt": "Agenda, lista de tareas y bolígrafo sobre un escritorio",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/5717416/pexels-photo-5717416.jpeg"
+  },
+  "distracciones-movil": {
+    "source": "https://www.pexels.com/photo/a-smartphone-on-a-desk-20895993/",
+    "author": "Rohit Sharma",
+    "alt": "Teléfono móvil junto a un cuaderno y bolígrafo",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/20895993/pexels-photo-20895993.jpeg"
+  },
+  "habitos-sostenibles": {
+    "source": "https://www.pexels.com/photo/opened-diary-with-pencil-placed-on-desk-5797898/",
+    "author": "Ann poan",
+    "alt": "Cuaderno abierto con un lápiz sobre la mesa",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/5797898/pexels-photo-5797898.jpeg"
+  },
+  "ordenar-archivos": {
+    "source": "https://www.pexels.com/photo/a-person-holding-documents-7545311/",
+    "author": "SHVETS production",
+    "alt": "Manos organizando documentos junto a un ordenador portátil",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/7545311/pexels-photo-7545311.jpeg"
+  },
+  "consumo-electrico": {
+    "source": "https://www.pexels.com/photo/electric-socket-with-plug-on-grey-wall-36272732/",
+    "author": "Jan van der Wolf",
+    "alt": "Enchufe negro conectado a una toma de corriente blanca",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/36272732/pexels-photo-36272732.jpeg"
+  },
+  "presupuesto-flujo-mensual": {
+    "source": "https://www.pexels.com/photo/a-close-up-shot-of-a-person-using-a-calculator-7680748/",
+    "author": "Kaboompics",
+    "alt": "Manos con calculadora roja y documentos de gastos",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/7680748/pexels-photo-7680748.jpeg"
+  },
+  "comparar-precios-compra": {
+    "source": "https://www.pexels.com/photo/person-shopping-online-7620626/",
+    "author": "Ivan S",
+    "alt": "Compra en línea con portátil, tarjeta y cajas de envío",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/7620626/pexels-photo-7620626.jpeg"
+  },
+  "auditar-suscripciones": {
+    "source": "https://www.pexels.com/photo/couple-people-woman-hand-6963017/",
+    "author": "Mikhail Nilov",
+    "alt": "Manos revisando facturas con una calculadora",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/6963017/pexels-photo-6963017.jpeg"
+  },
+  "detectar-web-fraudulenta": {
+    "source": "https://www.pexels.com/photo/two-people-purchasing-goods-online-6612279/",
+    "author": "Mikhail Nilov",
+    "alt": "Manos con tarjeta bancaria y ordenador durante una compra en línea",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/6612279/pexels-photo-6612279.jpeg"
+  },
+  "correos-phishing": {
+    "source": "https://www.pexels.com/photo/a-person-using-a-laptop-8903683/",
+    "author": "RDNE Stock project",
+    "alt": "Portátil y sobres de correo en un escritorio",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/8903683/pexels-photo-8903683.jpeg"
+  },
+  "ia-estudiar": {
+    "source": "https://www.pexels.com/photo/students-studying-in-a-library-using-laptop-and-books-8199759/",
+    "author": "Yan Krukau",
+    "alt": "Dos estudiantes con libros y portátil en una biblioteca",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/8199759/pexels-photo-8199759.jpeg"
+  },
+  "huella-datos-personales": {
+    "source": "https://www.pexels.com/photo/close-up-shot-of-a-person-using-a-smartphone-7971533/",
+    "author": "Darlene Alderson",
+    "alt": "Manos usando un teléfono inteligente ante un teclado",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/7971533/pexels-photo-7971533.jpeg"
+  },
+  "ingles-autodidacta": {
+    "source": "https://www.pexels.com/photo/laptop-and-books-on-brown-wooden-table-5676740/",
+    "author": "Ivan S",
+    "alt": "Libro de gramática inglesa y portátil sobre una mesa",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/5676740/pexels-photo-5676740.jpeg"
+  },
+  "comprension-lectora": {
+    "source": "https://www.pexels.com/photo/a-person-reading-a-book-9489939/",
+    "author": "Yaroslav Shuraev",
+    "alt": "Manos sosteniendo un libro abierto",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/9489939/pexels-photo-9489939.jpeg"
+  },
+  "repeticion-espaciada": {
+    "source": "https://www.pexels.com/photo/close-up-of-person-sitting-at-desk-studying-with-cards-8035282/",
+    "author": "Ron Lach",
+    "alt": "Manos organizando tarjetas de estudio sobre un escritorio",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/8035282/pexels-photo-8035282.jpeg"
+  },
+  "aprender-habilidad-digital": {
+    "source": "https://www.pexels.com/photo/a-woman-having-an-online-class-9040571/",
+    "author": "Alena Darmel",
+    "alt": "Persona tomando apuntes durante una clase en línea",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/9040571/pexels-photo-9040571.jpeg"
+  },
+  "eclipse-solar-espana-2027": {
+    "source": "https://www.pexels.com/photo/view-of-a-total-solar-eclipse-21336648/",
+    "author": "Emeric Laperriere",
+    "alt": "Fotografía de archivo de un eclipse total con la corona solar visible",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/21336648/pexels-photo-21336648.jpeg"
+  },
+  "busquedas-espana-2026": {
+    "source": "https://www.pexels.com/photo/graph-on-laptop-screen-3861957/",
+    "author": "ThisIsEngineering",
+    "alt": "Ordenador portátil mostrando un gráfico de datos",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/3861957/pexels-photo-3861957.jpeg"
+  },
+  "fases-luna": {
+    "source": "https://www.pexels.com/photo/full-moon-in-clear-blue-daytime-sky-28519052/",
+    "author": "Tim & Martin Klement",
+    "alt": "Luna visible sobre un cielo azul diurno",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/28519052/pexels-photo-28519052.jpeg"
+  },
+  "mareas-costa": {
+    "source": "https://www.pexels.com/photo/beach-during-low-tide-2309271/",
+    "author": "Matt Hardy",
+    "alt": "Costas de roca y arena durante la bajamar en Mont Saint-Michel",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/2309271/pexels-photo-2309271.jpeg"
+  },
+  "condensacion-ventanas": {
+    "source": "https://www.pexels.com/photo/macro-shot-of-water-droplets-on-glass-surface-36188411/",
+    "author": "Judi Jutras",
+    "alt": "Primer plano de gotas de condensación sobre un cristal",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/36188411/pexels-photo-36188411.jpeg"
+  },
+  "evaporacion-ropa": {
+    "source": "https://www.pexels.com/photo/laundry-clothes-hanging-in-clothesline-12259016/",
+    "author": "Susanne Jutzeler, suju-foto",
+    "alt": "Prendas tendidas al aire libre",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/12259016/pexels-photo-12259016.jpeg"
+  },
+  "estaciones-sombras": {
+    "source": "https://www.pexels.com/photo/modern-building-with-sun-clock-18111409/",
+    "author": "Joaquin Carfagna",
+    "alt": "Reloj solar en un edificio con sombra proyectada",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/18111409/pexels-photo-18111409.jpeg"
+  },
+  "cielo-azul": {
+    "source": "https://www.pexels.com/photo/stunning-sunset-over-a-tranquil-landscape-35418655/",
+    "author": "Alexander Tisko",
+    "alt": "Cielo naranja y azul al atardecer sobre un paisaje",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/35418655/pexels-photo-35418655.jpeg"
+  },
+  "ahorrar-en-casa": {
+    "source": "https://www.pexels.com/photo/woman-doing-accounting-from-home-5900033/",
+    "author": "Kaboompics",
+    "alt": "Persona calculando gastos domésticos con recibos y un cuaderno",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/5900033/pexels-photo-5900033.jpeg"
+  },
+  "ahorrar-supermercado": {
+    "source": "https://www.pexels.com/photo/woman-shopping-in-supermarket-4971916/",
+    "author": "Gustavo Fring",
+    "alt": "Persona pesando verduras en una báscula del supermercado",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/4971916/pexels-photo-4971916.jpeg"
+  },
+  "inflacion-espana-diciembre-2026": {
+    "source": "https://www.pexels.com/photo/euro-164493/",
+    "author": "Pixabay",
+    "alt": "Billetes de euro de distintas denominaciones",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/164493/pexels-photo-164493.jpeg"
+  },
+  "dejar-procrastinar": {
+    "source": "https://www.pexels.com/photo/hands-on-laptop-17604726/",
+    "author": "Beyzanur K.",
+    "alt": "Manos trabajando con un ordenador sobre una mesa de madera",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/17604726/pexels-photo-17604726.jpeg"
+  },
+  "comparar-tarifas": {
+    "source": "https://www.pexels.com/photo/modern-wifi-6-router-on-wooden-desk-32698507/",
+    "author": "Pascal",
+    "alt": "Enrutador wifi con antenas sobre un escritorio",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/32698507/pexels-photo-32698507.jpeg"
+  },
+  "gastos-anuales": {
+    "source": "https://www.pexels.com/photo/office-desk-with-calculator-and-financial-report-33175669/",
+    "author": "Bia Limova",
+    "alt": "Calculadora, bolígrafo e informe financiero",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/33175669/pexels-photo-33175669.jpeg"
+  },
+  "planificar-semana": {
+    "source": "https://www.pexels.com/photo/pen-on-open-planner-6446318/",
+    "author": "Mike Murray",
+    "alt": "Agenda semanal abierta con un bolígrafo",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/6446318/pexels-photo-6446318.jpeg"
+  },
+  "estudiar-con-preguntas": {
+    "source": "https://www.pexels.com/photo/student-writing-notes-on-her-notebook-6929214/",
+    "author": "Polina Tankilevitch",
+    "alt": "Estudiante escribiendo apuntes en un cuaderno",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/6929214/pexels-photo-6929214.jpeg"
+  },
+  "contrasenas-seguras": {
+    "source": "https://www.pexels.com/photo/secure-login-screen-with-password-entry-41507197/",
+    "author": "Dan Davison",
+    "alt": "Pantalla de inicio de sesión con contraseña enmascarada",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/41507197/pexels-photo-41507197.jpeg"
+  },
+  "aprender-programacion": {
+    "source": "https://www.pexels.com/photo/a-laptop-screen-with-text-4439901/",
+    "author": "Markus Spiske",
+    "alt": "Código informático en la pantalla de un portátil",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/4439901/pexels-photo-4439901.jpeg"
+  },
+  "habilidades-digitales": {
+    "source": "https://www.pexels.com/photo/a-person-using-a-laptop-7709101/",
+    "author": "MART PRODUCTION",
+    "alt": "Manos escribiendo en el teclado de un portátil",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/7709101/pexels-photo-7709101.jpeg"
+  },
+  "privacidad-internet": {
+    "source": "https://www.pexels.com/photo/a-laptop-over-a-round-table-4973899/",
+    "author": "Dan Nelson",
+    "alt": "Ordenador portátil con un icono de candado en la pantalla",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/4973899/pexels-photo-4973899.jpeg"
+  },
+  "google-ia-balance-2026": {
+    "source": "https://www.pexels.com/photo/person-using-macbook-on-table-top-574087/",
+    "author": "Lukas Blazek",
+    "alt": "Persona probando software en un ordenador portátil",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/574087/pexels-photo-574087.jpeg"
+  },
+  "ia-hogares-espana-2026": {
+    "source": "https://www.pexels.com/photo/man-using-a-tablet-in-a-kitchen-12673582/",
+    "author": "Anna Shvets",
+    "alt": "Persona utilizando una tableta mientras prepara verduras en la cocina",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/12673582/pexels-photo-12673582.jpeg"
+  },
+  "publicar-proyecto-github": {
+    "source": "https://www.pexels.com/photo/a-person-using-laptop-7988114/",
+    "author": "Mikhail Nilov",
+    "alt": "Desarrollador trabajando en código desde un portátil",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/7988114/pexels-photo-7988114.jpeg"
+  },
+  "texto-alternativo-imagenes": {
+    "source": "https://www.pexels.com/photo/photographer-sitting-at-desk-and-editing-photos-16313647/",
+    "author": "Kawê Rodrigues",
+    "alt": "Fotógrafo con cámara y portátil en un puesto de edición",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/16313647/pexels-photo-16313647.jpeg"
+  },
+  "filtrar-datos-javascript": {
+    "source": "https://www.pexels.com/photo/javascript-code-1972464/",
+    "author": "Markus Spiske",
+    "alt": "Código JavaScript de colores en una pantalla",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/1972464/pexels-photo-1972464.jpeg"
+  },
+  "recuperar-cuenta-github": {
+    "source": "https://www.pexels.com/photo/close-up-shot-of-a-laptop-5474301/",
+    "author": "cottonbro studio",
+    "alt": "Dispositivo USB de seguridad junto a un portátil",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/5474301/pexels-photo-5474301.jpeg"
+  },
+  "ia": {
+    "source": "https://www.pexels.com/photo/person-holding-white-document-paper-8085931/",
+    "author": "Ron Lach",
+    "alt": "Persona revisando documentos y tomando notas junto a un portátil",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/8085931/pexels-photo-8085931.jpeg"
+  },
+  "tendencias": {
+    "source": "https://www.pexels.com/photo/close-up-shot-of-laptop-screen-4604639/",
+    "author": "Markus Winkler",
+    "alt": "Detalle de un gráfico de tendencias en una pantalla",
+    "license": "Licencia de Pexels",
+    "licenseUrl": "https://www.pexels.com/es-es/license/",
+    "download": "https://images.pexels.com/photos/4604639/pexels-photo-4604639.jpeg"
+  },
+  "oceano-profundo": {
+    "source": "https://commons.wikimedia.org/wiki/File:Deep_Discoverer_(51816198671).jpg",
+    "author": "NOAA Ocean Exploration & Research",
+    "alt": "Robot submarino Deep Discoverer sobre el fondo marino durante la expedición del golfo de México de 2017",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Deep_Discoverer_%2851816198671%29.jpg"
+  }
+}

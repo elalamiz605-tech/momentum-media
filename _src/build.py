@@ -8,6 +8,7 @@ root = src.parent
 base = "https://" + (root / "CNAME").read_text().strip() + "/"
 info = json.loads((src / "info.json").read_text())
 references = json.loads((src / "references.json").read_text())
+photo_sources = json.loads((src / "photos.json").read_text())
 photos = {
     "curiosidades-cerebro": ("retina", "Fondo de ojo con el disco óptico a la izquierda", "Wikimedia Commons · CC0"),
     "percepcion-tiempo": ("clock_motion", "Reloj desenfocado por el movimiento", "Stefan van der Walt · dominio público"),
@@ -15,6 +16,7 @@ photos = {
     "regla-dos-minutos": ("coffee", "Taza de café sobre una mesa de madera", "Rachel Michetti · CC0"),
     "bloques-calendario": ("clock_motion", "Reloj desenfocado por el movimiento", "Stefan van der Walt · dominio público"),
 }
+photos.update({key: (key, p["alt"], p["author"]) for key, p in photo_sources.items()})
 credits = "https://github.com/scikit-image/scikit-image/blob/v0.24.0/skimage/data/_fetchers.py"
 extra = {
     "editorial": (credits, "Consultar los créditos y las condiciones de las fotografías"),
@@ -28,7 +30,15 @@ def photo(key, feature=False):
         return ""
     name, alt, _ = photos[key]
     priority = 'fetchpriority="high"' if feature else 'loading="lazy"'
-    return f'<img src="fotos/{name}.webp" width="600" height="400" {priority} alt="{alt}">'
+    width, height = (1100, 620) if key in photo_sources else (600, 400)
+    return f'<img src="fotos/{name}.webp" width="{width}" height="{height}" {priority} decoding="async" alt="{esc(alt)}">'
+
+def photo_credit(key):
+    if key not in photo_sources:
+        return esc(photos[key][2])
+    p = photo_sources[key]
+    note = " Imagen de archivo, no del eclipse de 2027." if key == "eclipse-solar-espana-2027" else ""
+    return f'Fotografía ilustrativa · <a href="{esc(p["source"])}">{esc(p["author"])}</a> · <a href="{esc(p["licenseUrl"])}">{esc(p["license"])}</a> · Recorte y conversión a WebP.{note}'
 
 def render(key, title, desc, body, article=False):
     path = "" if key == "index" else key + ".html"
@@ -85,6 +95,8 @@ for group in ["ciencia","vida","digital","medios","nuevas-guias"]:
         guides[fields[0]] = fields[1:]
 assert len(guides)==53
 assert set(references) == set(guides)
+assert set(photos) == set(guides)
+assert all((root / "fotos" / (value[0] + ".webp")).is_file() for value in photos.values())
 featured = "curiosidades-cerebro"
 cards = []
 order = ["regla-dos-minutos","video",featured] + [line.split("|")[0] for line in (src / "nuevas-guias.txt").read_text().splitlines()]
@@ -95,7 +107,7 @@ for key in order + [k for k in guides if k not in order]:
 {photo(key)}<small>{cat}</small>
 <h3><a href="{key}.html">{name}</a></h3>
 <p>{esc(desc)}</p></article>""")
-    visual = f'<figure>{photo(key,True)}<figcaption>{photos[key][2]}</figcaption></figure>' if key in photos else ''
+    visual = f'<figure>{photo(key,True)}<figcaption>{photo_credit(key)}</figcaption></figure>' if key in photos else ''
     exercise = src / (key+".html")
     refs = references[key]
     assert refs and all(u.startswith("https://") for u, _, _ in refs)

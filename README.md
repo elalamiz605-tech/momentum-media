@@ -12,6 +12,8 @@ Con el servidor activo, Node, Playwright y Chromium disponibles, ejecuta `node _
 
 Los originales se encuentran en [scikit-image 0.24.0](https://github.com/scikit-image/scikit-image/tree/v0.24.0/skimage/data). Las [notas individuales](https://github.com/scikit-image/scikit-image/blob/v0.24.0/skimage/data/_fetchers.py) identifican retina.jpg, camera.png y coffee.png como CC0 y clock_motion.png como dominio público. [CC0 admite uso comercial](https://github.com/github/choosealicense.com/blob/gh-pages/_licenses/cc0-1.0.txt). Conversión a WebP de calidad 83 con ancho máximo de 1080 píxeles. No se presupone patrocinio de los autores.
 
+Las fotografías editoriales adicionales proceden de Pexels (uso gratuito bajo [su licencia](https://www.pexels.com/es-es/license/)) y una fotografía de NOAA publicada en Wikimedia Commons bajo CC BY-SA 2.0. Consulta `_src/photos.json` para la fuente individual, autor, licencia y URL del original. Se sirven localmente como WebP de 1100 × 620 píxeles, recortadas y optimizadas; los pies de foto conservan atribución y licencia. La imagen de NOAA modificada se distribuye bajo la misma CC BY-SA 2.0. Las imágenes son ilustrativas y no presuponen patrocinio.
+
 ## Antes de publicar
 
 - Revisar por una persona los textos asistidos por IA y las referencias, especialmente el mapa de totalidad de la ESA, las fechas del INE y los ejemplos numéricos. Los capítulos enlazados aportan contexto general.
