@@ -7,6 +7,7 @@ src = Path(__file__).resolve().parent
 root = src.parent
 base = "https://" + (root / "CNAME").read_text().strip() + "/"
 info = json.loads((src / "info.json").read_text())
+references = json.loads((src / "references.json").read_text())
 photos = {
     "curiosidades-cerebro": ("retina", "Fondo de ojo con el disco óptico a la izquierda", "Wikimedia Commons · CC0"),
     "percepcion-tiempo": ("clock_motion", "Reloj desenfocado por el movimiento", "Stefan van der Walt · dominio público"),
@@ -83,6 +84,7 @@ for group in ["ciencia","vida","digital","medios","nuevas-guias"]:
         assert len(fields)==12 and fields[0] not in guides, fields[0]
         guides[fields[0]] = fields[1:]
 assert len(guides)==53
+assert set(references) == set(guides)
 featured = "curiosidades-cerebro"
 cards = []
 order = ["regla-dos-minutos","video",featured] + [line.split("|")[0] for line in (src / "nuevas-guias.txt").read_text().splitlines()]
@@ -95,16 +97,22 @@ for key in order + [k for k in guides if k not in order]:
 <p>{esc(desc)}</p></article>""")
     visual = f'<figure>{photo(key,True)}<figcaption>{photos[key][2]}</figcaption></figure>' if key in photos else ''
     exercise = src / (key+".html")
-    resource = esc(label)
-    if url.startswith('https://'):
-        resource = f'<a href="{esc(url)}">{resource}</a>'
+    refs = references[key]
+    assert refs and all(u.startswith("https://") for u, _, _ in refs)
+    resource = '\n'.join(f'<li><a href="{esc(u)}">{esc(t)}</a><span>{esc(d)}</span></li>' for u,t,d in refs)
     related = [f'<a href="{k}.html">{esc(g[1])}</a>' for k,g in guides.items() if k!=key and g[0]==cat][:3]
     render(key,title,desc,f"""<article class="story"><small>{cat}</small>
 <h1>{name}</h1><p class="lead">{esc(desc)}</p>
 {visual}
 {sections(fields)}
 {exercise.read_text() if exercise.exists() else ''}
-<aside>Para ampliar · {resource}</aside>
+<aside class="article-references" aria-labelledby="referencias">
+<h2 id="referencias">Fuentes y referencias</h2>
+<ul>
+{resource}
+</ul>
+<p class="reference-note">Los ejemplos prácticos y las cifras hipotéticas de la guía son ilustrativos; no son resultados publicados por las fuentes.</p>
+</aside>
 <h2>También en {cat}</h2>
 <ul><li>{'</li><li>'.join(related)}</li></ul>
 <a href="./#historias">← Ver todas las guías</a></article>""",True)

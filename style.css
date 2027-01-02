@@ -55,3 +55,10 @@ button{padding:10px 13px}
 aside label,output{display:block;margin:12px 0}
 output{color:var(--purple);font-weight:bold}
 #search{width:100%;margin-top:12px}
+
+.article-references{padding:22px;border-radius:0 10px 10px 0}
+.story .article-references h2{font-size:23px;margin:0 0 14px;letter-spacing:-.02em;color:#faf8ff}
+.article-references ul{padding-left:20px;margin:0}
+.article-references li+li{margin-top:12px}
+.article-references li span{display:block;color:var(--mute);font-size:15px;line-height:1.55;margin-top:3px}
+.article-references .reference-note{font-size:13px;line-height:1.55;margin:16px 0 0;padding-top:12px;border-top:1px solid var(--line)}

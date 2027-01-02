@@ -1,0 +1,543 @@
+{
+  "curiosidades-cerebro": [
+    [
+      "https://www.exploratorium.edu/snacks/blind-spot",
+      "Exploratorium · Experimento del punto ciego",
+      "Ausencia de visión en el disco óptico y demostración visual."
+    ]
+  ],
+  "oceano-profundo": [
+    [
+      "https://oceanservice.noaa.gov/facts/pressure.html",
+      "NOAA · Presión oceánica",
+      "Relación entre profundidad y presión."
+    ],
+    [
+      "https://oceanexplorer.noaa.gov/technology/subs-rovs/",
+      "NOAA Ocean Exploration · Vehículos operados a distancia",
+      "Uso de cámaras y robots en exploración submarina."
+    ]
+  ],
+  "eclipse-solar-espana-2027": [
+    [
+      "https://astronomia.ign.es/eclipses-de-sol-y-luna/eclipse-total-sol-de-2-de-agosto-2027",
+      "IGN · Eclipse total del 2 de agosto de 2027",
+      "Fecha, franja de totalidad y circunstancias de observación en España."
+    ],
+    [
+      "https://www.esa.int/es/media/total-solar-eclipse-2-august-2027-map-of-totality-in-spain",
+      "ESA · Mapa de totalidad en España",
+      "Localización geográfica de la franja."
+    ],
+    [
+      "https://science.nasa.gov/eclipses/faq/",
+      "NASA · Preguntas frecuentes sobre eclipses",
+      "Precauciones y observación indirecta del Sol."
+    ]
+  ],
+  "busquedas-espana-2026": [
+    [
+      "https://support.google.com/trends/answer/4365533?hl=es",
+      "Google Trends · Preguntas frecuentes sobre los datos",
+      "Normalización de valores, escala relativa y búsquedas con poco volumen."
+    ],
+    [
+      "https://newsinitiative.withgoogle.com/es-es/resources/trainings/fundamentals/google-trends-understanding-the-data/",
+      "Google News Initiative · Interpretar los datos",
+      "Lectura y comparación de series de interés."
+    ]
+  ],
+  "fases-luna": [
+    [
+      "https://science.nasa.gov/moon/moon-phases/",
+      "NASA · Fases lunares",
+      "Geometría Sol-Tierra-Luna y fases de iluminación."
+    ],
+    [
+      "https://science.nasa.gov/moon/top-moon-questions/",
+      "NASA · Preguntas sobre la Luna",
+      "Visibilidad de la Luna en el cielo diurno."
+    ]
+  ],
+  "mareas-costa": [
+    [
+      "https://www.puertos.es/servicios/oceanografia",
+      "Puertos del Estado · Oceanografía",
+      "Acceso a información y predicciones marítimas españolas."
+    ],
+    [
+      "https://oceanservice.noaa.gov/facts/tidefrequency.html",
+      "NOAA · Frecuencia de las mareas",
+      "Variación temporal de pleamares y bajamares."
+    ]
+  ],
+  "condensacion-ventanas": [
+    [
+      "https://openstax.org/books/college-physics-2e/pages/13-6-humidity-evaporation-and-boiling",
+      "OpenStax · Humedad, evaporación y ebullición",
+      "Vapor de agua, humedad relativa y condensación."
+    ]
+  ],
+  "evaporacion-ropa": [
+    [
+      "https://openstax.org/books/college-physics-2e/pages/13-6-humidity-evaporation-and-boiling",
+      "OpenStax · Humedad, evaporación y ebullición",
+      "Fundamento físico del paso del agua líquida a vapor y efecto de la humedad."
+    ]
+  ],
+  "estaciones-sombras": [
+    [
+      "https://spaceplace.nasa.gov/seasons/en/",
+      "NASA Space Place · Qué causa las estaciones",
+      "Inclinación del eje terrestre y variación estacional de la iluminación."
+    ]
+  ],
+  "cielo-azul": [
+    [
+      "https://spaceplace.nasa.gov/blue-sky/sp/",
+      "NASA Space Place · ¿Por qué el cielo es azul?",
+      "Dispersión de la luz solar y colores del atardecer."
+    ]
+  ],
+  "ahorrar-en-casa": [
+    [
+      "https://www.finanzasparatodos.es/como-elaborar-un-presupuesto",
+      "Finanzas para Todos · Cómo elaborar un presupuesto",
+      "Registro y clasificación de ingresos y gastos."
+    ],
+    [
+      "https://www.finanzasparatodos.es/errores-comunes-al-hacer-un-presupuesto-y-como-evitarlos",
+      "Finanzas para Todos · Errores comunes de presupuesto",
+      "Revisión de gastos y ajuste de estimaciones."
+    ]
+  ],
+  "ahorrar-supermercado": [
+    [
+      "https://europa.eu/youreurope/citizens/consumers/unfair-treatment/unfair-pricing/index_es.htm",
+      "Your Europe · Información sobre precios",
+      "Comparación del precio de venta por unidad de medida."
+    ]
+  ],
+  "inflacion-espana-diciembre-2026": [
+    [
+      "https://www.ine.es/dyngs/Prensa/adIPC1226.htm",
+      "INE · Indicador adelantado del IPC de diciembre de 2026",
+      "Publicación estadística del periodo citado; no equivale al resultado definitivo."
+    ],
+    [
+      "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176802&idp=1254735976607&menu=metodologia",
+      "INE · Metodología del IPC",
+      "Definición, series y cálculo de variaciones."
+    ]
+  ],
+  "dejar-procrastinar": [
+    [
+      "https://openstax.org/books/college-success-concise/pages/2-2-procrastination-the-enemy-within",
+      "OpenStax · Procrastinación",
+      "Identificación de obstáculos y estrategias para iniciar tareas."
+    ]
+  ],
+  "regla-dos-minutos": [
+    [
+      "https://jamesclear.com/how-to-stop-procrastinating",
+      "James Clear · La regla de los dos minutos",
+      "Formulación de la técnica para facilitar el inicio de una conducta."
+    ],
+    [
+      "https://jamesclear.com/habit-stacking",
+      "James Clear · Vincular hábitos",
+      "Uso de una rutina existente como señal de la siguiente acción."
+    ]
+  ],
+  "comparar-tarifas": [
+    [
+      "https://usuariosteleco.digital.gob.es/te-interesa/consejos-practicos/celebracion-de-contrato",
+      "Oficina de Atención al Usuario de Telecomunicaciones · Celebración del contrato",
+      "Información que conviene comprobar antes de contratar telefonía o internet."
+    ],
+    [
+      "https://europa.eu/youreurope/citizens/consumers/shopping/contract-information/index_es.htm",
+      "Your Europe · Información contractual",
+      "Precio total y condiciones de contratación."
+    ]
+  ],
+  "gastos-anuales": [
+    [
+      "https://www.finanzasparatodos.es/errores-comunes-al-hacer-un-presupuesto-y-como-evitarlos",
+      "Finanzas para Todos · Errores comunes de presupuesto",
+      "Previsión de gastos y revisión periódica."
+    ],
+    [
+      "https://www.finanzasparatodos.es/paso-a-paso-como-hacer-tu-presupuesto-personal",
+      "Finanzas para Todos · Presupuesto personal",
+      "Organización de ingresos y pagos."
+    ]
+  ],
+  "planificar-semana": [
+    [
+      "https://openstax.org/books/college-success-concise/pages/2-3-how-to-manage-time",
+      "OpenStax · Cómo gestionar el tiempo",
+      "Planificación de tareas y disponibilidad real."
+    ]
+  ],
+  "estudiar-con-preguntas": [
+    [
+      "https://www.learningscientists.org/blog/2016/6/23-1",
+      "The Learning Scientists · Práctica de recuperación",
+      "Recuperar conocimiento sin consultar apuntes y comprobar respuestas."
+    ],
+    [
+      "https://pubmed.ncbi.nlm.nih.gov/21252317/",
+      "Karpicke y Blunt · Retrieval practice (Science, 2011)",
+      "Estudio experimental sobre aprendizaje mediante recuperación."
+    ]
+  ],
+  "bloques-calendario": [
+    [
+      "https://support.google.com/calendar/answer/37115?hl=es",
+      "Ayuda de Google Calendar · Crear un evento periódico",
+      "Configuración de frecuencia y finalización de eventos recurrentes."
+    ],
+    [
+      "https://openstax.org/books/college-success/pages/3-7-enhanced-strategies-for-time-and-task-management",
+      "OpenStax · Estrategias de gestión del tiempo y las tareas",
+      "Métodos de planificación y revisión de tareas."
+    ]
+  ],
+  "contrasenas-seguras": [
+    [
+      "https://docs.github.com/es/authentication/keeping-your-account-and-data-secure/creating-a-strong-password",
+      "GitHub Docs · Crear una contraseña segura",
+      "Contraseñas exclusivas y gestores."
+    ],
+    [
+      "https://www.incibe.es/sites/default/files/contenidos/politicas/fichas/2024/CHECKLIST_CONTRASE%C3%91AS_2024.pdf",
+      "INCIBE · Lista de comprobación de contraseñas",
+      "Segundo factor y protección de credenciales."
+    ]
+  ],
+  "aprender-programacion": [
+    [
+      "https://developer.mozilla.org/es/docs/Web/HTML/Reference/Elements/input/number",
+      "MDN · Entrada numérica HTML",
+      "Validación, límites y pasos del campo numérico."
+    ],
+    [
+      "https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat",
+      "MDN · Intl.NumberFormat",
+      "Formato de números y monedas según el idioma."
+    ]
+  ],
+  "habilidades-digitales": [
+    [
+      "https://developer.mozilla.org/es/docs/Learn_web_development/Getting_started/Environment_setup/Dealing_with_files",
+      "MDN · Manejo de archivos",
+      "Estructura de carpetas, nombres y rutas relativas."
+    ],
+    [
+      "https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/digital-competence-framework-digcomp/digcomp-30_en",
+      "Comisión Europea · DigComp 3.0",
+      "Marco de competencias digitales."
+    ]
+  ],
+  "privacidad-internet": [
+    [
+      "https://support.google.com/chrome/answer/114662?hl=ES",
+      "Ayuda de Google Chrome · Permisos de sitios",
+      "Configuración de cámara, micrófono, ubicación y notificaciones."
+    ],
+    [
+      "https://www.aepd.es/areas-de-actuacion/recomendaciones/medidas",
+      "AEPD · Medidas preventivas de privacidad",
+      "Protección de dispositivos y datos personales."
+    ]
+  ],
+  "google-ia-balance-2026": [
+    [
+      "https://geminicli.com/docs/get-started/gemini-3/",
+      "Gemini CLI · Gemini 3 Pro y Gemini 3 Flash",
+      "Disponibilidad, modelos y límites en esa interfaz concreta."
+    ]
+  ],
+  "ia-hogares-espana-2026": [
+    [
+      "https://learn.microsoft.com/en-us/training/modules/responsible-ai/",
+      "Microsoft Learn · Uso responsable de la IA",
+      "Limitaciones, supervisión y verificación de resultados."
+    ]
+  ],
+  "publicar-proyecto-github": [
+    [
+      "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility",
+      "GitHub Docs · Visibilidad del repositorio",
+      "Consecuencias de pasar un proyecto de privado a público o viceversa."
+    ],
+    [
+      "https://docs.github.com/en/code-security/concepts/secret-security/secret-leakage-risks",
+      "GitHub Docs · Riesgos de filtración de secretos",
+      "Exposición de credenciales y conveniencia de revocarlas."
+    ]
+  ],
+  "texto-alternativo-imagenes": [
+    [
+      "https://www.w3.org/WAI/tutorials/images/decision-tree/?hl=en",
+      "W3C WAI · Árbol de decisión para texto alternativo",
+      "Elección del texto según el propósito de la imagen."
+    ],
+    [
+      "https://developer.mozilla.org/es/docs/Web/HTML/Reference/Elements/img",
+      "MDN · Elemento HTML img",
+      "Uso del atributo alt."
+    ]
+  ],
+  "filtrar-datos-javascript": [
+    [
+      "https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Array/filter",
+      "MDN · Array.prototype.filter()",
+      "Comportamiento del filtrado y creación de una copia superficial."
+    ]
+  ],
+  "recuperar-cuenta-github": [
+    [
+      "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/preventing-unauthorized-access",
+      "GitHub Docs · Prevención de accesos no autorizados",
+      "Revisión de accesos, credenciales y medidas de recuperación."
+    ]
+  ],
+  "video": [
+    [
+      "https://creativecommons.org/licenses/by/4.0/legalcode.es",
+      "Creative Commons · Licencia CC BY 4.0",
+      "Condiciones de atribución, modificaciones y uso comercial."
+    ],
+    [
+      "https://www.boe.es/eli/es/rdlg/1996/04/12/1",
+      "BOE · Ley de Propiedad Intelectual",
+      "Derechos de reproducción y comunicación pública en España."
+    ]
+  ],
+  "ia": [
+    [
+      "https://learn.microsoft.com/en-us/training/modules/responsible-ai/",
+      "Microsoft Learn · Uso responsable de la IA",
+      "Necesidad de supervisar y validar resultados generados."
+    ]
+  ],
+  "tendencias": [
+    [
+      "https://support.google.com/trends/answer/4365533?hl=es",
+      "Google Trends · Preguntas frecuentes sobre los datos",
+      "Significado del interés relativo y límites de la interpretación."
+    ],
+    [
+      "https://newsinitiative.withgoogle.com/es-es/resources/trainings/fundamentals/google-trends-understanding-the-data/",
+      "Google News Initiative · Interpretar los datos",
+      "Contexto geográfico, temporal y comparación de consultas."
+    ]
+  ],
+  "recordar-suenos": [
+    [
+      "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+      "NINDS · Bases del sueño",
+      "Etapas REM y no REM y presencia de sueños durante ambas."
+    ]
+  ],
+  "percepcion-tiempo": [
+    [
+      "https://pubmed.ncbi.nlm.nih.gov/16512313/",
+      "Wittmann y Lehnhoff · Age effects in perception of time (2005)",
+      "Estudio sobre edad y percepción temporal, con sus limitaciones metodológicas."
+    ]
+  ],
+  "memoria-humana": [
+    [
+      "https://www.apa.org/topics/learning-memory",
+      "American Psychological Association · Aprendizaje y memoria",
+      "Procesos de aprendizaje, almacenamiento y recuperación de información."
+    ]
+  ],
+  "arcoiris": [
+    [
+      "https://scijinks.gov/about/k-12-education/optical-phenomena/what-causes-rainbow",
+      "NOAA · Qué causa un arcoíris",
+      "Refracción, reflexión interna, ángulos y arco secundario."
+    ]
+  ],
+  "metodo-135": [
+    [
+      "https://www.themuse.com/advice/a-better-todo-list-the-135-rule/",
+      "The Muse · The 1-3-5 Rule",
+      "Descripción de la lista de una tarea grande, tres medianas y cinco pequeñas."
+    ],
+    [
+      "https://openstax.org/books/college-success-concise/pages/2-3-how-to-manage-time",
+      "OpenStax · Cómo gestionar el tiempo",
+      "Contexto general de planificación de tareas."
+    ]
+  ],
+  "distracciones-movil": [
+    [
+      "https://support.google.com/android/answer/9346420?hl=es",
+      "Ayuda de Android · Bienestar digital",
+      "Control del uso y configuración del modo sin distracciones."
+    ],
+    [
+      "https://support.apple.com/es-es/guide/iphone/iphd6288a67f/ios",
+      "Soporte de Apple · Modo de concentración",
+      "Configuración de personas y aplicaciones permitidas."
+    ]
+  ],
+  "habitos-sostenibles": [
+    [
+      "https://pubmed.ncbi.nlm.nih.gov/21749245/",
+      "Lally y colaboradores · Experiences of habit formation (2011)",
+      "Estudio cualitativo de la formación de hábitos."
+    ],
+    [
+      "https://jamesclear.com/habit-stacking",
+      "James Clear · Vincular hábitos",
+      "Propuesta práctica para asociar una nueva rutina con otra existente."
+    ]
+  ],
+  "ordenar-archivos": [
+    [
+      "https://developer.mozilla.org/es/docs/Learn_web_development/Getting_started/Environment_setup/Dealing_with_files",
+      "MDN · Manejo de archivos",
+      "Organización de carpetas y nombres de archivos en proyectos."
+    ],
+    [
+      "https://www.incibe.es/sites/default/files/docs/guia_como_crear_una_copia_de_seguridad.pdf",
+      "INCIBE · Cómo crear una copia de seguridad",
+      "Preparación y comprobación de copias de seguridad."
+    ]
+  ],
+  "consumo-electrico": [
+    [
+      "https://cnmc.es/facil-para-ti/que-hace-la-cnmc-para-consumidores/comercializacion-y-suministro-electrico",
+      "CNMC · Comercialización y suministro eléctrico",
+      "Componentes de potencia contratada y energía consumida."
+    ],
+    [
+      "https://www.cnmc.es/facil-para-ti/herramientas-utiles/energ%C3%ADa",
+      "CNMC · Herramientas de energía",
+      "Consulta de comparadores y herramientas de factura."
+    ]
+  ],
+  "presupuesto-flujo-mensual": [
+    [
+      "https://www.finanzasparatodos.es/paso-a-paso-como-hacer-tu-presupuesto-personal",
+      "Finanzas para Todos · Presupuesto personal",
+      "Registro de ingresos, gastos y organización del presupuesto."
+    ]
+  ],
+  "comparar-precios-compra": [
+    [
+      "https://europa.eu/youreurope/citizens/consumers/shopping/contract-information/index_es.htm",
+      "Your Europe · Información contractual",
+      "Precio total, gastos adicionales y condiciones antes de contratar."
+    ],
+    [
+      "https://europa.eu/youreurope/citizens/consumers/shopping/shipping-delivery/index_es.htm",
+      "Your Europe · Envío y entrega",
+      "Información sobre entrega de compras."
+    ]
+  ],
+  "auditar-suscripciones": [
+    [
+      "https://www.finanzasparatodos.es/los-gastos-ocultos-que-estan-minando-tu-dinero",
+      "Finanzas para Todos · Gastos ocultos",
+      "Identificación de pequeños cargos y suscripciones recurrentes."
+    ],
+    [
+      "https://consumer.ftc.gov/articles/getting-and-out-free-trials-auto-renewals-and-negative-option-subscriptions",
+      "FTC · Pruebas gratuitas y renovaciones automáticas (EE. UU.)",
+      "Consejos de comprobación de cargos y cancelación; no es normativa española."
+    ]
+  ],
+  "detectar-web-fraudulenta": [
+    [
+      "https://www.incibe.es/sites/default/files/docs/fichas_compra_segura_internet_web_vfinal.pdf",
+      "INCIBE · Fichas prácticas de compra segura en internet",
+      "Comprobaciones del comercio, métodos de pago y seguridad."
+    ],
+    [
+      "https://www.aepd.es/preguntas-frecuentes/17-internet-y-redes-sociales/FAQ-1701-como-puedo-proteger-mi-privacidad-en-internet",
+      "AEPD · Privacidad en internet",
+      "Protección de información personal al navegar y comprar."
+    ]
+  ],
+  "correos-phishing": [
+    [
+      "https://www.incibe.es/sites/default/files/docs/poster-phishing.pdf",
+      "INCIBE · Phishing: identificación y respuesta",
+      "Señales de suplantación, verificación independiente y actuación."
+    ]
+  ],
+  "ia-estudiar": [
+    [
+      "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+      "UNESCO · Orientaciones sobre IA generativa en educación e investigación",
+      "Uso educativo, supervisión y protección de datos."
+    ],
+    [
+      "https://www.learningscientists.org/blog/2016/6/23-1",
+      "The Learning Scientists · Práctica de recuperación",
+      "Intentar responder sin consultar la solución y comprobar el aprendizaje."
+    ]
+  ],
+  "huella-datos-personales": [
+    [
+      "https://www.aepd.es/preguntas-frecuentes/17-internet-y-redes-sociales/FAQ-1701-como-puedo-proteger-mi-privacidad-en-internet",
+      "AEPD · Cómo proteger la privacidad en internet",
+      "Visibilidad de publicaciones y control limitado de las copias compartidas."
+    ],
+    [
+      "https://www.aepd.es/areas-de-actuacion/recomendaciones/medidas",
+      "AEPD · Medidas preventivas de privacidad",
+      "Herramientas para reducir exposición de datos personales."
+    ]
+  ],
+  "ingles-autodidacta": [
+    [
+      "https://learnenglish.britishcouncil.org/free-resources/reading",
+      "British Council · Comprensión lectora",
+      "Recursos de inglés organizados por nivel."
+    ],
+    [
+      "https://learnenglish.britishcouncil.org/frequently-asked-questions",
+      "British Council · Preguntas frecuentes",
+      "Opciones de aprendizaje autónomo y recursos gratuitos."
+    ]
+  ],
+  "comprension-lectora": [
+    [
+      "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/reading-comprehension-strategies/",
+      "Education Endowment Foundation · Estrategias de comprensión lectora",
+      "Preguntas, resumen, inferencias y comprobación de la comprensión."
+    ]
+  ],
+  "repeticion-espaciada": [
+    [
+      "https://www.learningscientists.org/blog/2018/7/5-1",
+      "The Learning Scientists · Optimizar el calendario de aprendizaje",
+      "Distribución de repasos e intervalos de práctica."
+    ],
+    [
+      "https://www.learningscientists.org/blog/2016/6/23-1",
+      "The Learning Scientists · Práctica de recuperación",
+      "Comprobación de conocimientos sin mirar los apuntes."
+    ]
+  ],
+  "aprender-habilidad-digital": [
+    [
+      "https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/digital-competence-framework-digcomp/digcomp-30_en",
+      "Comisión Europea · DigComp 3.0",
+      "Marco de competencias digitales, incluida la resolución de problemas."
+    ],
+    [
+      "https://www.learningscientists.org/blog/2018/7/5-1",
+      "The Learning Scientists · Calendario de aprendizaje",
+      "Contexto sobre distribución de la práctica."
+    ]
+  ]
+}

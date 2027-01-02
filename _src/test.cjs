@@ -20,12 +20,15 @@ assert.equal(new Set(paths).size,58);
           await Promise.all([...document.images].map(img=>{img.loading='eager';return img.decode()}));
           return {
             links:[...document.links].map(a=>a.href),
+            isArticle:JSON.parse(document.querySelector('[type="application/ld+json"]').textContent)['@type']==='Article',
+            references: [...document.querySelectorAll('.article-references')].map(e=>[...e.querySelectorAll('a')].map(a=>a.href)),
             canonical:document.querySelector('[rel=canonical]').href,
             json:JSON.parse(document.querySelector('[type="application/ld+json"]').textContent).url,
             valid:document.querySelectorAll('h1').length===1 && document.documentElement.scrollWidth<=innerWidth
           };
         });
         assert(data.valid,path);
+        if(data.isArticle){assert.equal(data.references.length,1,path);assert(data.references[0].length>0,path);assert(data.references[0].every(url=>url.startsWith('https://')&&!url.includes('github.com/')),path);}
         assert.equal(data.canonical,base+path);
         assert.equal(data.json,base+path);
         for(const link of data.links) {
