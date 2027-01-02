@@ -4,7 +4,7 @@ Revista estática en español. GitHub Pages publica la raíz de main. Mantener C
 
 ## Desarrollo
 
-Desde la raíz, ejecuta `python3 -m http.server 8000 --bind 127.0.0.1`. Edita los originales de _src y ejecuta `python3 _src/build.py` para regenerar HTML, sitemap y robots. Incluye los resultados en el mismo commit. Cada línea de los archivos de texto contiene el slug, categoría, título, entradilla, tres pares de subtítulo y párrafo, URL y nombre de la lectura complementaria, separados por barras verticales. Al ampliar el catálogo actualiza el recuento en el generador y las pruebas.
+Desde la raíz, ejecuta `python3 -m http.server 8000 --bind 127.0.0.1`. Edita los HTML publicados y ejecuta `python3 _src/build.py` para comprobar los enlaces, las imágenes, los metadatos y el RSS sin sobrescribir el contenido. El generador histórico se conserva en `_src/build_legacy.py` únicamente como referencia.
 
 Con el servidor activo, Node, Playwright y Chromium disponibles, ejecuta `node _src/test.cjs`. La variable CHROMIUM permite indicar otra ruta del navegador. La prueba imprime los enlaces externos para su comprobación por separado.
 
@@ -21,3 +21,7 @@ Las fotografías editoriales adicionales proceden de Pexels (uso gratuito bajo [
 - La fusión permite el rastreo. Verificar HTTPS, respuesta real de robots y sitemap, indexación y métricas móviles en Search Console tras publicar.
 - Antes de monetizar, comprobar las condiciones de GitHub Pages y las políticas vigentes de Google. Verificar titularidad con los datos que facilite AdSense. Configurar una plataforma de consentimiento certificada por Google donde proceda, con rechazo y retirada accesibles. Probar sin consentimiento, con aceptación y tras revocación. Actualizar privacidad y cookies. Usar solo la línea ads.txt que corresponda a la cuenta y comprobar el dominio raíz y el subdominio. No se incluyen etiquetas publicitarias ni identificadores ficticios.
 - Revisar cada mes consultas, clics, páginas vistas y, solo tras la aprobación, RPM de página e ingresos reales por sección. Para estimar páginas vistas mensuales, multiplicar el objetivo de ingresos por 1000 y dividir por el RPM observado. Si el objetivo es beneficio, sumar antes los costes. Priorizar mejoras de guías que resuelvan consultas reales.
+
+## Edición del portal (2027-01-02)
+
+Los HTML publicados son la fuente de verdad: conservan los textos ampliados, créditos, referencias y ejercicios. No ejecutar el antiguo generador sobre ellos. Se ha desactivado su sobrescritura por defecto; utilizar `python3 _src/build.py` para comprobar enlaces, metadatos y RSS. Al añadir una guía, actualizar portada, categoría, sitemap y RSS. `_src/test.cjs` prueba el portal con Playwright y Chromium.

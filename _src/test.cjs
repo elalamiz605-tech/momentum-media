@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const origin = 'http://127.0.0.1:8000/';
 const base = 'https://media.momentum-habits.com/';
 const paths = [...fs.readFileSync('sitemap.xml','utf8').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1].slice(base.length));
-assert.equal(new Set(paths).size,58);
+assert.equal(new Set(paths).size,64);
 (async()=>{
   const browser = await chromium.launch({executablePath:process.env.CHROMIUM || '/usr/bin/chromium'});
   try {
@@ -34,14 +34,14 @@ assert.equal(new Set(paths).size,58);
         for(const link of data.links) {
           const u = new URL(link);
           if (u.origin+'/'===origin) {
-            assert(paths.includes(u.pathname.slice(1)),link);
-            if(u.hash) assert(['#contenido','#historias'].includes(u.hash));
+            assert(paths.includes(u.pathname.slice(1))||u.pathname==='/feed.xml',link);
+            if(u.hash && u.pathname===new URL(page.url()).pathname) assert(await page.locator(u.hash).count()>0,link);
           } else external.add(link);
         }
       }
       await page.goto(origin);
       if(process.env.SHOTS) await page.screenshot({path:'/tmp/home'+width+'.jpg'});
-      const visible = page.locator('.grid article:visible');
+      const visible = page.locator('#historias .grid article:visible');
       assert.equal(await visible.count(),53);
       for(const btn of await page.locator('[data-filter]').all()){
         await btn.click();
@@ -54,7 +54,7 @@ assert.equal(new Set(paths).size,58);
       assert.equal(await visible.count(),0);
       await page.fill('#search','linea ciego');
       assert.equal(await visible.count(),1);
-      await visible.locator('a').click();
+      await visible.locator('h3 a').click();
       await page.click('#toggle');
       assert.equal(await page.locator('#target.line').count(),1);
       await page.goto(origin+'ahorrar-supermercado.html');
@@ -62,6 +62,10 @@ assert.equal(new Set(paths).size,58);
       assert.match(await page.textContent('output'),/6,00/);
       await page.fill('#weight','0');
       assert.match(await page.textContent('output'),/Indica/);
+      await page.goto(origin+'recursos.html');
+      assert.match(await page.locator('[data-calculator=budget] output').textContent(),/200,00/);
+      assert.match(await page.locator('[data-calculator=power] output').textContent(),/60 kWh/);
+      await page.fill('#hours','25');assert.match(await page.locator('[data-calculator=power] output').textContent(),/24 horas/);
       console.log(width,paths.length,'pages OK');
     }
     assert.deepEqual(errors,[]);

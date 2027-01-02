@@ -62,3 +62,74 @@ output{color:var(--purple);font-weight:bold}
 .article-references li+li{margin-top:12px}
 .article-references li span{display:block;color:var(--mute);font-size:15px;line-height:1.55;margin-top:3px}
 .article-references .reference-note{font-size:13px;line-height:1.55;margin:16px 0 0;padding-top:12px;border-top:1px solid var(--line)}
+
+/* Editorial layouts */
+.site-header{display:block;padding:0;border-bottom:1px solid var(--line)}
+.masthead{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:24px 0}
+.category-nav{gap:clamp(12px,2.2vw,28px);padding:14px 0;border-top:1px solid var(--line);font-size:15px}
+.category-nav a{white-space:nowrap;font-weight:650;color:var(--mute)}
+.category-nav a:hover,.category-nav a[aria-current=page]{color:var(--purple)}
+.frontpage{margin:38px 0 30px}
+.front-intro{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:26px}
+.front-intro h1{font-size:clamp(36px,4vw,54px);max-width:620px}
+.front-intro p{max-width:350px;color:var(--mute);margin:0 0 8px}
+.front-grid{display:grid;grid-template-columns:1.75fr 1fr;gap:26px}
+.feature-story{border:1px solid var(--line);background:#191624;overflow:hidden;border-radius:16px}
+.feature-story img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.feature-copy{padding:24px 28px 28px}
+.feature-copy h2{font-size:clamp(27px,3.8vw,46px)}
+.feature-copy h2 a,.mini-story h3 a{text-decoration:none}
+.feature-copy p{color:var(--mute);margin:14px 0}
+.eyebrow{display:block;color:var(--purple);font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}
+.read-link{font-weight:750;color:var(--purple)}
+.front-side{display:flex;flex-direction:column;gap:18px}
+.front-side h2{font-family:system-ui;font-size:19px;letter-spacing:0;margin:0}
+.mini-story{display:grid;grid-template-columns:116px minmax(0,1fr);align-items:center;gap:14px;border-bottom:1px solid var(--line);padding-bottom:18px}
+.mini-story img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:9px}
+.mini-story h3{font-size:clamp(19px,2.3vw,26px);margin:5px 0}
+.topic-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:32px 0}
+.topic-strip a{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:10px;padding:12px;text-decoration:none;font-size:14px}
+.topic-strip a span,.card-date{font-size:13px;color:var(--mute)}
+.topic-strip a:hover{border-color:var(--purple)}
+.resource-banner{display:flex;align-items:center;justify-content:space-between;gap:24px;border:1px solid #5b497d;background:#221a35;border-radius:14px;padding:24px;margin:36px 0 48px}
+.resource-banner h2{font-size:30px}
+.resource-banner p{margin:8px 0 0;color:var(--mute)}
+.action{display:inline-block;background:var(--purple);color:#171023;padding:12px 18px;font-weight:750;border-radius:8px;text-decoration:none;white-space:nowrap}
+.action:hover{background:#e2d7ff;color:#171023}
+.section-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.section-heading>a{font-size:14px;color:var(--purple)}
+.grid article{min-width:0}
+.grid h3{font-size:clamp(23px,2.4vw,29px)}
+.grid img{transition:filter .15s ease}
+.image-link{display:block}
+.image-link:hover img{filter:brightness(.9)}
+.card-date{display:block}
+.crumb{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--mute);margin:24px 0}
+.story .crumb{margin:0 0 22px}
+.category-intro{margin:22px 0 36px;padding:24px 0 30px;border-bottom:1px solid var(--line)}
+.category-intro p{font-size:20px;max-width:700px;color:var(--mute)}
+.category-intro>span{font-size:14px;color:var(--purple)}
+.article-meta{display:flex;flex-wrap:wrap;gap:5px 14px;align-items:center;font-size:13px;line-height:1.5;color:var(--mute);margin:18px 0}
+.article-meta>a{font-weight:650}
+.toc{background:#191624;border:1px solid var(--line);border-radius:10px;padding:14px 20px;font-size:16px;margin:20px 0 32px}
+.toc summary{cursor:pointer;font-weight:700;color:var(--purple)}
+.toc ol{margin:12px 0 0;padding-left:22px}
+.share-row{display:flex;align-items:center;flex-wrap:wrap;gap:12px;font-size:15px;padding:18px 0;border-block:1px solid var(--line)}
+.share-status{color:var(--mute);font-size:13px}
+.related-grid{display:grid;gap:14px;margin:22px 0}
+.related-grid .mini-story{grid-template-columns:110px minmax(0,1fr);align-items:center}
+.related-grid .mini-story h3{font-size:23px}
+.calculator-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.calculator{padding:24px;background:#191624;border:1px solid var(--line);border-radius:14px;min-width:0}
+.calculator h2{font-size:29px}
+.calculator p{font-size:15px;color:var(--mute)}
+.calculator label{display:block;font-size:15px;margin-top:12px}
+.calculator input{display:block;width:100%;border-radius:8px;margin-top:4px}
+.calculator output{font-size:17px;margin:20px 0;padding:14px;background:#27203a;border-radius:8px;min-height:60px}
+.calculator>a{font-size:15px;color:var(--purple)}
+.resource-guides{margin:50px 0}
+.site-footer{align-items:flex-start}
+.site-footer p{margin:8px 0}
+.site-footer nav{max-width:620px}
+@media(max-width:900px){.topic-strip{grid-template-columns:repeat(3,minmax(0,1fr))}.calculator-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.front-grid{grid-template-columns:1.35fr 1fr}.mini-story{grid-template-columns:90px minmax(0,1fr)}}
+@media(max-width:700px){.masthead{flex-direction:column;align-items:flex-start;padding:16px 0}.masthead nav{font-size:14px;gap:14px}.category-nav{gap:10px 18px;font-size:14px}.front-intro{display:block}.front-grid,.calculator-grid{grid-template-columns:1fr}.frontpage{margin-top:24px}.front-side{margin-top:6px}.feature-copy{padding:18px}.topic-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.resource-banner{display:block;padding:18px}.resource-banner .action{margin-top:15px;white-space:normal}.article-meta{font-size:12px}.related-grid .mini-story{grid-template-columns:90px minmax(0,1fr)}.site-footer nav{gap:10px 14px}.calculator{padding:18px}}
