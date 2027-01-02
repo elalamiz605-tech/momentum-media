@@ -9,6 +9,7 @@ base = "https://" + (root / "CNAME").read_text().strip() + "/"
 info = json.loads((src / "info.json").read_text())
 photos = {
     "curiosidades-cerebro": ("retina", "Fondo de ojo con el disco óptico a la izquierda", "Wikimedia Commons · CC0"),
+    "percepcion-tiempo": ("clock_motion", "Reloj desenfocado por el movimiento", "Stefan van der Walt · dominio público"),
     "video": ("camera", "Fotógrafo ante una cámara sobre trípode", "Lav Varshney · CC0"),
     "regla-dos-minutos": ("coffee", "Taza de café sobre una mesa de madera", "Rachel Michetti · CC0"),
     "bloques-calendario": ("clock_motion", "Reloj desenfocado por el movimiento", "Stefan van der Walt · dominio público"),
@@ -38,6 +39,7 @@ def render(key, title, desc, body, article=False):
     if key in photos or not path:
         schema["image"] = base + "fotos/" + photos[key if path else "curiosidades-cerebro"][0] + ".webp"
         image = f'<meta property="og:image" content="{schema["image"]}">'
+    verification = '<meta name="google-site-verification" content="qgb6RhDBrGrypI5Ncag9yuMgt-tvFdGiVCCLPGjZtGE" />' if key == "index" else ""
     title, desc = esc(title), esc(desc)
     footer = ''.join(f'<a href="{k}.html">{t}</a>' for k,t in zip(info,["Política editorial","Contacto","Privacidad y cookies","Aviso legal"]))
     (root / (path or "index.html")).write_text(f"""<!doctype html>
@@ -52,6 +54,7 @@ def render(key, title, desc, body, article=False):
 <meta property="og:url" content="{url}">
 <meta property="og:type" content="{'article' if article else 'website'}">
 {image}
+{verification}
 <link rel="icon" href="favicon.svg">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">{json.dumps(schema,ensure_ascii=False)}</script>
@@ -74,15 +77,15 @@ for key,(title,desc,*fields) in info.items():
     render(key,title,desc,f'<div class="story"><h1>{title}</h1><p class="lead">{desc}</p>{sections(fields)}{link}</div>')
 
 guides = {}
-for group in ["ciencia","vida","digital","medios"]:
+for group in ["ciencia","vida","digital","medios","nuevas-guias"]:
     for line in (src / (group+".txt")).read_text().splitlines():
         fields = line.split("|")
         assert len(fields)==12 and fields[0] not in guides, fields[0]
         guides[fields[0]] = fields[1:]
-assert len(guides)==33
+assert len(guides)==53
 featured = "curiosidades-cerebro"
 cards = []
-order = ["regla-dos-minutos","video",featured]
+order = ["regla-dos-minutos","video",featured] + [line.split("|")[0] for line in (src / "nuevas-guias.txt").read_text().splitlines()]
 for key in order + [k for k in guides if k not in order]:
     cat,title,desc,*fields,url,label = guides[key]
     name = esc(title)
@@ -93,7 +96,7 @@ for key in order + [k for k in guides if k not in order]:
     visual = f'<figure>{photo(key,True)}<figcaption>{photos[key][2]}</figcaption></figure>' if key in photos else ''
     exercise = src / (key+".html")
     resource = esc(label)
-    if url.startswith(('https://github.com/', 'https://raw.githubusercontent.com/')):
+    if url.startswith('https://'):
         resource = f'<a href="{esc(url)}">{resource}</a>'
     related = [f'<a href="{k}.html">{esc(g[1])}</a>' for k,g in guides.items() if k!=key and g[0]==cat][:3]
     render(key,title,desc,f"""<article class="story"><small>{cat}</small>

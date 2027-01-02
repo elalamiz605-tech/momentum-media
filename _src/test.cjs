@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const origin = 'http://127.0.0.1:8000/';
 const base = 'https://media.momentum-habits.com/';
 const paths = [...fs.readFileSync('sitemap.xml','utf8').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1].slice(base.length));
-assert.equal(new Set(paths).size,38);
+assert.equal(new Set(paths).size,58);
 (async()=>{
   const browser = await chromium.launch({executablePath:process.env.CHROMIUM || '/usr/bin/chromium'});
   try {
@@ -39,7 +39,7 @@ assert.equal(new Set(paths).size,38);
       await page.goto(origin);
       if(process.env.SHOTS) await page.screenshot({path:'/tmp/home'+width+'.jpg'});
       const visible = page.locator('.grid article:visible');
-      assert.equal(await visible.count(),33);
+      assert.equal(await visible.count(),53);
       for(const btn of await page.locator('[data-filter]').all()){
         await btn.click();
         assert(await visible.count()>0);
