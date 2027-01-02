@@ -23,7 +23,7 @@
 <main id="contenido">
 <article class="story"><nav class="crumb" aria-label="Ruta de navegación"><a href="./">Inicio</a><span aria-hidden="true">/</span><a href="educacion.html">Educación</a><span aria-hidden="true">/</span><span aria-current="page">Guía</span></nav><small>Educación</small>
 <h1>Tu primer programa web, una calculadora de presupuesto</h1><div class="article-meta"><a href="editorial.html">Momentum Media · Edición asistida por IA</a><span>Publicado <time datetime="2026-12-31T17:22:38Z">31 dic 2026</time></span><span>Actualizado <time datetime="2027-01-02T04:49:47Z">2 ene 2027</time></span><span>2 min de lectura aprox.</span></div><p class="lead">Construye una página que reste gastos a ingresos y aprende a detectar un error que puede pasar inadvertido cuando pruebas con números redondos.</p>
-<figure><img src="fotos/aprender-programacion.webp" width="1100" height="620" fetchpriority="high" decoding="async" alt="Código informático en la pantalla de un portátil"><figcaption>Fotografía ilustrativa · <a href="https://www.pexels.com/photo/a-laptop-screen-with-text-4439901/">Markus Spiske</a> · <a href="https://www.pexels.com/es-es/license/">Licencia de Pexels</a> · Recorte y conversión a WebP.</figcaption></figure><details class="toc"><summary>En esta guía</summary><ol><li><a href="#guia-seccion-1">Define el resultado antes de programar</a></li><li><a href="#guia-seccion-2">Haz que los números signifiquen dinero</a></li><li><a href="#guia-seccion-3">Prueba los casos incómodos</a></li></ol></details>
+<figure><img src="fotos/aprender-programacion.webp" width="1100" height="620" fetchpriority="high" decoding="async" alt="Código informático en la pantalla de un portátil"><figcaption>Fotografía ilustrativa · <a href="https://www.pexels.com/photo/a-laptop-screen-with-text-4439901/">Markus Spiske</a> · <a href="https://www.pexels.com/es-es/license/">Licencia de Pexels</a> · Recorte y conversión a WebP.</figcaption></figure><details class="toc"><summary>En esta guía</summary><ol><li><a href="#guia-seccion-1">Define el resultado antes de programar</a></li><li><a href="#guia-seccion-2">Haz que los números signifiquen dinero</a></li><li><a href="#guia-seccion-3">Prueba los casos incómodos</a></li><li><a href="#ejercicio-aplicado">Un ejemplo completo para practicar</a></li></ol></details>
 
 <h2 id="guia-seccion-1">Define el resultado antes de programar</h2>
 <p>Crea una carpeta con index.html, style.css y app.js. En la página enlaza la hoja de estilos y carga el script con defer. Añade un formulario con dos campos de tipo number, identificados como ingresos y gastos, y una etiqueta visible para cada uno. Usa required, min=&quot;0&quot; y step=&quot;0.01&quot; para aceptar importes positivos o cero con céntimos. Añade un botón de envío y un elemento output para el saldo.</p>
@@ -32,6 +32,25 @@
 <h2 id="guia-seccion-3">Prueba los casos incómodos</h2>
 <p>Con 50 de ingreso y 50,25 de gasto debe aparecer un déficit de 25 céntimos. Con ambos a cero, el saldo es cero. En cambio, al borrar los ingresos y enviar, el formulario debe pedir el dato. Si sigue visible el saldo anterior, vacía el resultado al recibir el evento input. Por último, recorre la página con el tabulador y confirma que se distingue qué campo tiene el foco.</p>
 
+<h2 id="ejercicio-aplicado">Un ejemplo completo para practicar</h2>
+<p>Guarda el fragmento siguiente como un archivo HTML local. Sirve para comprobar el cálculo con importes sencillos sin conexión y sin transmitir datos. Para proyectos reales, revisa los límites numéricos y las reglas aplicables a tu caso.</p><pre><code>&lt;form id="presupuesto"&gt;
+  &lt;label&gt;Ingresos &lt;input id="ing" type="number" min="0" step="0.01" required&gt;&lt;/label&gt;
+  &lt;label&gt;Gastos &lt;input id="gas" type="number" min="0" step="0.01" required&gt;&lt;/label&gt;
+  &lt;button&gt;Calcular&lt;/button&gt;
+  &lt;output id="saldo" aria-live="polite"&gt;&lt;/output&gt;
+&lt;/form&gt;
+&lt;script&gt;
+const form = document.querySelector('#presupuesto');
+const salida = document.querySelector('#saldo');
+form.addEventListener('input', () =&gt; salida.textContent = '');
+form.addEventListener('submit', event =&gt; {
+  event.preventDefault();
+  const a = Math.round(form.querySelector('#ing').valueAsNumber * 100);
+  const b = Math.round(form.querySelector('#gas').valueAsNumber * 100);
+  salida.textContent = new Intl.NumberFormat('es-ES',
+    {style:'currency', currency:'EUR'}).format((a-b)/100);
+});
+&lt;/script&gt;</code></pre><p>Introduce 1.200 y 950. El saldo debe ser 250 euros. Después intercambia las cifras: aparecerá un saldo negativo de 250 euros. Borra un campo y verifica que el navegador impide calcular un importe incompleto. Puedes comparar el resultado con la <a href="recursos.html">calculadora de presupuesto de la revista</a>.</p>
 <aside class="article-references" aria-labelledby="referencias">
 <h2 id="referencias">Fuentes y referencias</h2>
 <ul>

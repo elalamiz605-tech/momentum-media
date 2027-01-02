@@ -23,7 +23,7 @@
 <main id="contenido">
 <article class="story"><nav class="crumb" aria-label="Ruta de navegación"><a href="./">Inicio</a><span aria-hidden="true">/</span><a href="educacion.html">Educación</a><span aria-hidden="true">/</span><span aria-current="page">Guía</span></nav><small>Educación</small>
 <h1>Cómo filtrar datos en JavaScript sin perder el original</h1><div class="article-meta"><a href="editorial.html">Momentum Media · Edición asistida por IA</a><span>Publicado <time datetime="2027-01-01T03:18:49Z">1 ene 2027</time></span><span>Actualizado <time datetime="2027-01-02T04:49:47Z">2 ene 2027</time></span><span>2 min de lectura aprox.</span></div><p class="lead">Con cinco importes ficticios y una línea de código puedes comprobar tres errores frecuentes al seleccionar gastos de una lista.</p>
-<figure><img src="fotos/filtrar-datos-javascript.webp" width="1100" height="620" fetchpriority="high" decoding="async" alt="Código JavaScript de colores en una pantalla"><figcaption>Fotografía ilustrativa · <a href="https://www.pexels.com/photo/javascript-code-1972464/">Markus Spiske</a> · <a href="https://www.pexels.com/es-es/license/">Licencia de Pexels</a> · Recorte y conversión a WebP.</figcaption></figure><details class="toc"><summary>En esta guía</summary><ol><li><a href="#guia-seccion-1">Convierte la pregunta en una condición</a></li><li><a href="#guia-seccion-2">Busca los casos que cambian el resultado</a></li><li><a href="#guia-seccion-3">Comprueba lo que se conserva</a></li></ol></details>
+<figure><img src="fotos/filtrar-datos-javascript.webp" width="1100" height="620" fetchpriority="high" decoding="async" alt="Código JavaScript de colores en una pantalla"><figcaption>Fotografía ilustrativa · <a href="https://www.pexels.com/photo/javascript-code-1972464/">Markus Spiske</a> · <a href="https://www.pexels.com/es-es/license/">Licencia de Pexels</a> · Recorte y conversión a WebP.</figcaption></figure><details class="toc"><summary>En esta guía</summary><ol><li><a href="#guia-seccion-1">Convierte la pregunta en una condición</a></li><li><a href="#guia-seccion-2">Busca los casos que cambian el resultado</a></li><li><a href="#guia-seccion-3">Comprueba lo que se conserva</a></li><li><a href="#ejercicio-aplicado">Ejercicio con nombres y categorías</a></li></ol></details>
 
 <h2 id="guia-seccion-1">Convierte la pregunta en una condición</h2>
 <p>Quieres revisar todos los movimientos de al menos 20 euros. Trabaja en la consola de una página local de práctica con esta expresión escrita a mano: [8, 20, 32, -25, 20].filter(importe =&gt; importe &gt;= 20). El método evalúa cada elemento y crea una lista nueva con los que superan la prueba. El resultado debe ser [20, 32, 20].</p>
@@ -32,6 +32,16 @@
 <h2 id="guia-seccion-3">Comprueba lo que se conserva</h2>
 <p>Guarda la lista inicial en una variable llamada gastos y el resultado en otra llamada revision. Comprueba gastos.length y revision.length. Deben valer cinco y tres. Prueba después un umbral de 100 euros. Espera una lista vacía y muestra un mensaje si no hay coincidencias. Si trabajas con objetos en lugar de números, recuerda que ambas listas pueden compartir referencias a los mismos objetos y que editar uno puede afectar a ambas vistas.</p>
 
+<h2 id="ejercicio-aplicado">Ejercicio con nombres y categorías</h2>
+<p>Prueba ahora con registros ficticios que incluyen categoría e importe. Filtra por las dos condiciones a la vez. No necesitas instalar una biblioteca ni enviar información personal a un servidor.</p><pre><code>const movimientos = [
+  {categoria: 'libros', importe: 22},
+  {categoria: 'comida', importe: 28},
+  {categoria: 'libros', importe: 10}
+];
+const resultado = movimientos.filter(
+  m =&gt; m.categoria === 'libros' &amp;&amp; m.importe &gt;= 20
+);
+console.log(resultado);</code></pre><p>Solo debe aparecer el registro de libros de 22 euros. Cambia la categoría a comida y comprueba que aparece el movimiento de 28. Si sustituyes <code>&amp;&amp;</code> por <code>||</code>, cambia la pregunta: basta con que una condición sea cierta, por lo que entrarían los tres registros iniciales.</p><p>Para comprobar que el resultado no modifica la longitud de la lista original, imprime <code>movimientos.length</code>. Debe seguir valiendo tres. Si después quieres modificar un objeto sin alterar el original, crea una copia independiente de los campos que vayas a editar.</p>
 <aside class="article-references" aria-labelledby="referencias">
 <h2 id="referencias">Fuentes y referencias</h2>
 <ul>

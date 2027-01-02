@@ -34,7 +34,7 @@ assert.equal(new Set(paths).size,64);
         for(const link of data.links) {
           const u = new URL(link);
           if (u.origin+'/'===origin) {
-            assert(paths.includes(u.pathname.slice(1))||u.pathname==='/feed.xml',link);
+            assert(paths.includes(u.pathname.slice(1))||u.pathname==='/feed.xml'||/^\/pines\/[a-z0-9-]+\.jpg$/.test(u.pathname),link);
             if(u.hash && u.pathname===new URL(page.url()).pathname) assert(await page.locator(u.hash).count()>0,link);
           } else external.add(link);
         }

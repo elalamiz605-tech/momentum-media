@@ -133,3 +133,6 @@ output{color:var(--purple);font-weight:bold}
 .site-footer nav{max-width:620px}
 @media(max-width:900px){.topic-strip{grid-template-columns:repeat(3,minmax(0,1fr))}.calculator-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.front-grid{grid-template-columns:1.35fr 1fr}.mini-story{grid-template-columns:90px minmax(0,1fr)}}
 @media(max-width:700px){.masthead{flex-direction:column;align-items:flex-start;padding:16px 0}.masthead nav{font-size:14px;gap:14px}.category-nav{gap:10px 18px;font-size:14px}.front-intro{display:block}.front-grid,.calculator-grid{grid-template-columns:1fr}.frontpage{margin-top:24px}.front-side{margin-top:6px}.feature-copy{padding:18px}.topic-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.resource-banner{display:block;padding:18px}.resource-banner .action{margin-top:15px;white-space:normal}.article-meta{font-size:12px}.related-grid .mini-story{grid-template-columns:90px minmax(0,1fr)}.site-footer nav{gap:10px 14px}.calculator{padding:18px}}
+
+/* Ejemplos y fragmentos de código accesibles */
+.story pre{max-width:100%;overflow-x:auto;background:#201b30;border:1px solid var(--line);border-radius:10px;padding:18px;font-size:14px;line-height:1.55;white-space:pre;tab-size:2}.story code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.9em}.story p code{overflow-wrap:anywhere;color:var(--purple)}

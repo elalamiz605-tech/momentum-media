@@ -1,0 +1,9 @@
+# Preparación de Momentum Media — 2027-01-02
+- 64 URL del sitemap, 53 artículos. Revisión estructural: h1 único, canónica coherente, referencias, imagen y fecha en cada artículo. No equivale a revisión factual humana o aprobación de AdSense.
+- Se ampliaron doce guías breves con ejemplos y procedimientos originales. Comprobar la exactitud y actualidad de las referencias antes del lanzamiento comercial.
+- El sitio no instala etiquetas de publicidad ni de analítica durante esta fase.
+- Completar la identificación profesional del titular según corresponda. No introducir datos fiscales o domicilios no confirmados. Consultar el artículo 10 de la LSSI: https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a10
+- Si se activa Analytics, configurar consentimiento básico: ninguna petición de Google Analytics antes de una aceptación válida, opción de rechazo equivalente y mecanismo de retirada. Actualizar privacidad con los tratamientos reales. Documentación: https://support.google.com/analytics/answer/10000067
+- Antes de activar AdSense, verificar el estado del dominio raíz momentum-habits.com en la cuenta, titularidad, ads.txt real y CMP certificada cuando corresponda. https://support.google.com/adsense/answer/13554116
+- Confirmar que el alojamiento permite el modelo comercial. GitHub Pages limita el alojamiento de negocios en línea; algunas formas de monetización están permitidas pero no se presupone que una revista diseñada como negocio con publicidad esté autorizada. Mantener el código en GitHub y, si hace falta, utilizar un alojamiento estático compatible antes de monetizar. https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features
+- Comprobar Search Console después de que procese las nuevas URL, sin confundir páginas descubiertas con indexadas.
